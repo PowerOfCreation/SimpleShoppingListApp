@@ -337,8 +337,8 @@ importers:
         specifier: 57.0.22
         version: 57.0.22(expo@57.0.26)
       expo-doctor:
-        specifier: 1.21.8
-        version: 1.21.8
+        specifier: 1.21.9
+        version: 1.21.9
       expo-sqlite-mock:
         specifier: 4.0.0
         version: 4.0.0(better-sqlite3@12.8.0)(expo-sqlite@57.0.3(expo@57.0.26)(react-native@0.86.3(@babel/core@7.29.13(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.13(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.86.3(@babel/core@7.29.13(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.0)(react@19.2.3)(supports-color@8.1.1))(react@19.2.3))(expo@57.0.26)(jest@29.7.0(@types/node@25.5.0)(supports-color@8.1.1)(ts-node@10.9.2(@types/node@25.5.0)(typescript@6.0.3)))
@@ -2901,8 +2901,8 @@ packages:
     peerDependencies:
       expo: '*'
 
-  expo-doctor@1.21.8:
-    resolution: {integrity: sha512-O05U/k4AX/khIFQ9DJkDYAe5wYMGrGWiAZmyQ/gn6n99buTozKbPFnz/fzF4MjuYki19FkPQSB/UI+3pkS2q7w==}
+  expo-doctor@1.21.9:
+    resolution: {integrity: sha512-m9XYoXHKV65geL/49vrw0CeBv9aEB23cmOo5aC9xK6EKsazd3zH6MysXHhnOnEz5+dH6LULG7syqtJuS9cIsmw==}
     engines: {node: ^22.13.0 || ^24.3.0 || ^26.0.0 || >=27.0.0}
     hasBin: true
 
@@ -8661,7 +8661,7 @@ snapshots:
       expo: 57.0.26(46b4397e0567e71f3a9f7d2865c7af0a)
       ua-parser-js: 0.7.41
 
-  expo-doctor@1.21.8: {}
+  expo-doctor@1.21.9: {}
 
   expo-file-system@57.0.7(expo@57.0.26)(react-native@0.86.3(@babel/core@7.29.13(supports-color@8.1.1))(@react-native/jest-preset@0.86.3(@babel/core@7.29.13(supports-color@8.1.1))(react@19.2.3)(supports-color@8.1.1))(@react-native/metro-config@0.86.3(@babel/core@7.29.13(supports-color@8.1.1))(supports-color@8.1.1))(@types/react@19.3.0)(react@19.2.3)(supports-color@8.1.1)):
     dependencies:
