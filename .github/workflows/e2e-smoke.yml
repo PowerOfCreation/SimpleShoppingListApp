@@ -60,8 +60,8 @@ jobs:
       - name: Install Maestro CLI
         env:
           # renovate: datasource=github-release-attachments depName=mobile-dev-inc/Maestro
-          MAESTRO_VERSION: cli-2.12.1
-          MAESTRO_SHA256: 54dbb0716425626604973cbb374c585ca30272375d9ce15177a1152765ddd9d7
+          MAESTRO_VERSION: cli-2.14.0
+          MAESTRO_SHA256: 8ec4d45b57d8fe1cabac5063fba93fe8badd1b0768a01918be2c192b28b96500
         run: |
           set -euo pipefail
           curl -sSfL -o "$RUNNER_TEMP/maestro.zip" "https://github.com/mobile-dev-inc/Maestro/releases/download/${MAESTRO_VERSION}/maestro.zip"
