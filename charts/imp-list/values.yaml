@@ -39,7 +39,7 @@ backend:
     repository: docker.io/powerofcreation/imp-list-backend
     # Kept current automatically by Renovate's built-in helm-values manager
     # whenever .github/workflows/backend-release.yml promotes a new tag.
-    tag: "0.3.2-rc.3@sha256:81342ba19a231baab9f6b3748456e17a00336cf58518a46c9d6ecd2890ec521d"
+    tag: "0.3.2-rc.4@sha256:5652c629f06d2a092db667469b16582a4e7aa0996fd47b4d2465d30dc62d4db7"
     pullPolicy: IfNotPresent
 
   # The backend listens on a hardcoded :8080 (no PORT env var) — targetPort
