@@ -1,6 +1,12 @@
 import { router, useFocusEffect, useLocalSearchParams } from "expo-router"
 import React from "react"
-import { Pressable, View, StyleSheet, TextInput, FlatList } from "react-native"
+import {
+  Pressable,
+  View,
+  StyleSheet,
+  TextInputInstance,
+  FlatList,
+} from "react-native"
 import { SafeAreaView } from "react-native-safe-area-context"
 import { ThemedText } from "@/components/ThemedText"
 import { ThemedTextInput } from "@/components/ThemedTextInput"
@@ -21,7 +27,7 @@ export default function NewIngredient() {
     undefined
   )
   const [showPriorityPicker, setShowPriorityPicker] = React.useState(false)
-  const inputRef = React.useRef<TextInput>(null)
+  const inputRef = React.useRef<TextInputInstance>(null)
 
   const dividerColor = useThemeColor({}, "divider")
   const textSecondaryColor = useThemeColor({}, "textSecondary")

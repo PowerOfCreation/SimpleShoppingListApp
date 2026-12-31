@@ -4,7 +4,7 @@ import {
   View,
   StyleSheet,
   KeyboardAvoidingView,
-  TextInput,
+  TextInputInstance,
 } from "react-native"
 import React from "react"
 import { ThemedText } from "./ThemedText"
@@ -23,7 +23,7 @@ export type TextInputSheetProps = {
 
 export function TextInputSheet(props: TextInputSheetProps) {
   const [text, setText] = React.useState(props.initialValue)
-  const inputRef = React.useRef<TextInput>(null)
+  const inputRef = React.useRef<TextInputInstance>(null)
 
   React.useEffect(() => {
     if (props.visible) {

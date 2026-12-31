@@ -25,3 +25,12 @@ jest.mock("expo-secure-store", () => {
     }),
   }
 })
+
+// In dev mode expo-sqlite opens a devtools WebSocket for every database, whose
+// reconnect timer would leak into tests that count pending fake timers.
+jest.mock("expo/devtools", () => ({
+  getDevToolsPluginClientAsync: jest.fn(async () => ({
+    addMessageListener: jest.fn(),
+    sendMessage: jest.fn(),
+  })),
+}))

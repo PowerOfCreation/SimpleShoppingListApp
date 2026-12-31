@@ -90,7 +90,7 @@ export default function AboutScreen() {
             <ThemedText>
               No releases available up to your installed version.
             </ThemedText>
-          ) : null
+          ) : undefined
         }
         renderItem={({ item }) => (
           <View style={[styles.release, { backgroundColor: surface }]}>
