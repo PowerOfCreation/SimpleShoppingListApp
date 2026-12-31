@@ -1,6 +1,6 @@
 import { router, useFocusEffect } from "expo-router"
 import React from "react"
-import { View, StyleSheet, TextInput } from "react-native"
+import { View, StyleSheet, TextInputInstance } from "react-native"
 import { SafeAreaView } from "react-native-safe-area-context"
 import { ThemedText } from "@/components/ThemedText"
 import { PrimaryButton } from "@/components/PrimaryButton"
@@ -17,7 +17,7 @@ export default function NewShoppingList() {
   const [invalidInputExplanation, setInvalidInputExplanation] =
     React.useState("")
   const [creating, setCreating] = React.useState(false)
-  const inputRef = React.useRef<TextInput>(null)
+  const inputRef = React.useRef<TextInputInstance>(null)
 
   const { status } = useAuth()
   const isSignedIn = status === "signedIn"

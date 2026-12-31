@@ -1,4 +1,4 @@
-import { Share, type ShareAction } from "react-native"
+import { Share } from "react-native"
 import { fireEvent, screen, waitFor } from "@testing-library/react-native"
 import { renderRouter } from "expo-router/testing-library"
 
@@ -168,7 +168,7 @@ describe("ShareShoppingList", () => {
   it("hands the link to the system share sheet", async () => {
     const shareSpy = jest
       .spyOn(Share, "share")
-      .mockResolvedValue({ action: "sharedAction" } as ShareAction)
+      .mockResolvedValue({ action: "sharedAction", activityType: undefined })
 
     await renderShareScreen()
 

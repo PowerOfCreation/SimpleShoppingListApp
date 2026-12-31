@@ -6,6 +6,7 @@ onlyBuiltDependencies:
 allowBuilds:
   better-sqlite3: true
   unrs-resolver: true
+  "@parcel/watcher": false
 
 saveExact: true
 strictPeerDependencies: false

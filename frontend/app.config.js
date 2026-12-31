@@ -112,6 +112,10 @@ const config = {
           // pointed at a plain-http backend (e.g. a local dev server over
           // adb reverse) fails every sync request silently.
           usesCleartextTraffic: true,
+          // SDK 58 turns R8 on for release builds by default. Keep it off until
+          // it has been tested on its own: missing keep rules only show up as
+          // crashes in the finished release app.
+          enableMinifyInReleaseBuilds: false,
         },
       },
     ],

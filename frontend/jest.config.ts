@@ -1,4 +1,8 @@
+import { createRequire } from "node:module"
 import type { Config } from "jest"
+
+// Jest 30 loads this file as an ES module, where `require` does not exist.
+const { resolve } = createRequire(import.meta.url)
 
 const config: Config = {
   verbose: true,
@@ -28,7 +32,7 @@ const config: Config = {
   coverageDirectory: "<rootDir>/coverage/",
   // https://github.com/microsoft/accessibility-insights-web/pull/5421#issuecomment-1109168149
   moduleNameMapper: {
-    "^uuid$": require.resolve("uuid"),
+    "^uuid$": resolve("uuid"),
   },
 }
 
