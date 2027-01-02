@@ -38,7 +38,7 @@ jobs:
           fetch-tags: true
 
       - name: 🛠️ Install git-cliff
-        uses: taiki-e/install-action@72c3ce8c13229c05980c8b8d810f42bc12148908 # v2.91.12
+        uses: taiki-e/install-action@2e53f2042a857e0917426871cbe3f2a9280eba17 # v2.91.14
         with:
           # No @version: the action SHA pins git-cliff via its checksummed manifest (+ cooldown).
           # A version missing from that manifest would silently fall back to cargo-binstall
